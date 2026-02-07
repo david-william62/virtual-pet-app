@@ -1,0 +1,144 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ============================================
+# SENSITIVE FILES - DO NOT COMMIT
+# ============================================
+
+# Environment variables and configuration
+.env
+.env.*
+!.env.example
+*.env
+*.env.*
+!*.env.example
+
+# API Keys and Secrets
+lib/core/config/appwrite_config.dart
+!lib/core/config/appwrite_config.example.dart
+**/secrets.dart
+**/api_keys.dart
+
+# Firebase Configuration Files
+android/app/google-services.json
+!android/app/google-services.example.json
+ios/Runner/GoogleService-Info.plist
+!ios/Runner/GoogleService-Info.example.plist
+ios/firebase_app_id_file.json
+
+# Android Signing Keys
+*.keystore
+*.jks
+android/key.properties
+!android/key.properties.example
+android/app/upload-keystore.jks
+android/app/debug.keystore
+
+# iOS Signing & Provisioning
+ios/Runner/GoogleService-Info.plist
+ios/Runner.xcworkspace/xcshareddata/
+*.mobileprovision
+*.p12
+*.cer
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# macOS
+macos/Pods/
+macos/.symlinks/
+macos/Flutter/ephemeral/
+
+# Local Configuration
+android/local.properties
+!android/local.properties.example
+ios/.generated/
+.flutter-plugins-dependencies
+
+# Database & Cache
+*.db
+*.sqlite
+*.sqlite3
+*.realm
+*.hive
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+.temp/
+.cache/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE-specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.test_coverage/
+coverage/
+test/.test_coverage.dart
+
+# Generated files (uncomment if you want to ignore generated files)
+# *.g.dart
+# *.freezed.dart
+# *.mocks.dart

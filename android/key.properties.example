@@ -1,0 +1,13 @@
+# Android Signing Key Configuration
+# This file contains the configuration for signing your Android app.
+# DO NOT commit this file to version control!
+# 
+# To generate a signing key, run:
+# keytool -genkey -v -keystore ~/upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+#
+# Then copy this file to key.properties and fill in the values below.
+
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=/path/to/your/upload-keystore.jks
